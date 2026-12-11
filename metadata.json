@@ -1,0 +1,6 @@
+{
+  "name": "أجواء",
+  "description": "تطبيق طقس متكامل يدعم فحص المنطقة تلقائياً والبحث اليدوي مع جميع الدول والمحافظات والمناطق",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

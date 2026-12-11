@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">أجواء</string>
+    <string name="detect_location">فحص موقعي تلقائياً</string>
+    <string name="search_hint">ابحث عن دولة، محافظة، مدينة أو منطقة…</string>
+    <string name="hourly_forecast">توقعات الساعات القادمة</string>
+    <string name="daily_forecast">توقعات 10 أيام</string>
+    <string name="air_quality">جودة الهواء</string>
+    <string name="uv_index">الأشعة فوق البنفسجية</string>
+    <string name="wind">الرياح</string>
+    <string name="humidity">الرطوبة</string>
+    <string name="pressure">الضغط الجوي</string>
+    <string name="sunrise_sunset">الشروق والغروب</string>
+    <string name="cloud_cover">الغطاء السحابي</string>
+    <string name="precipitation">الهطول المطري</string>
+    <string name="visibility_feels">الحرارة المحسوسة</string>
+    <string name="saved_locations">المناطق المحفوظة</string>
+    <string name="world_directory">دليل الدول والمحافظات والمناطق</string>
+    <string name="settings_title">الإعدادات والوحدات</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="refresh">تحديث</string>
+</resources>
